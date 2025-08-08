@@ -1,0 +1,357 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+body {
+    font-family: "Poppins", sans-serif;
+    color: #1B1A1A;
+    
+}
+
+a {
+    text-decoration: none;
+    color: #1B1A1A;
+}
+
+p {
+    margin: 0;
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400;
+}
+
+p + p {
+    margin-top: 15px;
+}
+
+h1, h2, h3, h4, h5 {
+    font-weight: 400;
+    line-height: 70.4px;
+    margin: 0;
+    padding: 0;
+}
+
+/* h4 {
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    margin: 0;
+    padding: 0;
+} */
+
+.h2biggest {
+    font-size: 40px;
+    line-height: 42px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+img {
+    max-width: 100%;
+}
+
+.container {
+    box-sizing: border-box;
+    width: 80%;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 15px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+header {
+    display: flex;
+}
+
+.header_list {
+    display: flex;
+    gap: 30px;
+}
+
+.header_nav a {
+    font-size: 15px;
+    opacity: 0.7;
+    transition: opacity 0.3s;
+}
+
+.btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+    font-weight: 400;
+    font-size: 16px;
+
+    width: 165px;
+    height: 50px;
+
+    background: #1B1A1A;
+    border-radius: 15px;
+
+    transition: opacity 0.3s;
+}
+
+.welcome {
+    margin: 15px 0;
+    height: 720px;
+    display: flex;
+    background-color: #ECE7E4;
+    
+}
+
+.welcome__text {
+    width: 50%;
+    padding: 20px;
+}
+
+.welcome__subtitle {
+    margin: 0;
+    padding: 0;
+}
+
+.welcome__title {
+    font-size: 64px;
+}
+
+.welcome__desc {
+    margin: 40px 0;
+    font-size: 18px;
+    opacity: 0.7;
+}
+
+.welcome_img {
+    background-image: url("wishboneimg/welcomeimg.png"); 
+    background-repeat: no-repeat;
+    background-position: right;
+    width: 50%;
+    height: 100%;
+
+}
+
+.author {
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+
+.author_text {
+    width: 501px;
+    
+}
+
+.author_title {
+    font-size: 17px;
+    line-height: 26px;
+    margin: 0;
+    padding: 0;
+}
+
+.our {
+    margin-top: 15px;
+}
+
+.ourFirm {
+    width: 50%;
+    padding-left: auto;
+    padding-right: auto;
+    justify-self: flex-end;
+}
+
+.author_desc {
+    display: flex;
+}
+
+.subtitle {
+   color: #645C55;
+    font-size: 14px;
+    margin: 0;
+    padding: 0; 
+}
+
+.readingHouse_subtitle {
+    display: none;
+    /* color: #645C55;
+    font-size: 14px;
+    margin: 0;
+    padding: 0; */
+}
+
+.readingHouse {
+    background-image: url("wishboneimg/readinghouse.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 600px;
+    margin-top: 15px;
+}
+
+.readingHouse p {
+    display: none;
+}
+
+.author {
+    padding: 45px 0;
+
+}
+
+.our {
+    padding: 45px 0;
+
+}
+
+.our_text {
+    align-self: center;
+    justify-self: center;
+}
+
+.our_process {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding-top: 45px; 
+}
+
+.theMarble {
+    background-image: url("wishboneimg/themarble.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    height: 600px;
+    margin-top: 15px;
+}   
+
+.priorClient {
+    background-color: #403E3B;
+    height: 410px;
+    color: white;
+    padding: 100px 0;
+    gap: 25px;
+}
+
+.clients {
+    display: flex;
+}
+
+.client_text .subtitle {
+    color: #ECE7E4;
+}
+
+.client_icons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 35px;
+    width: 50%;
+    padding: 20px 0;
+}
+
+.theSwirl {
+    background-image: url("wishboneimg/theswirl.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    height: 600px;
+    padding-top: 15px;  
+}
+
+.features {
+    padding: 45px 0;
+    background-color: #F7F7F7;
+    
+}
+
+
+.featuresImage {
+    padding: 15px 0;
+}
+
+
+.features a {
+    padding-top: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.meetTeam {
+    padding: 50px 10px;
+    background-color: #efe8e8;
+}
+
+.meetTeam .container {
+    display: flex;
+}
+
+.meet_text {
+    width: 50%;
+}
+
+.team {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 35px;
+    height: 392px;
+    
+}
+
+.maker {
+    display: flex;
+    gap: 15px;
+    height: 100px;
+    width: 280px;
+}
+
+.maker_desc {
+    align-self: center;
+    justify-self: center;
+}
+
+.getintouch {
+    background-color: #CEC4BC;
+    height: 314px;
+    padding: 100px 0;
+    
+}
+
+.getintouch .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.git_text {
+    width: 50%;
+   
+}
+
+.footer {
+    height: 204px;
+    padding: 85px 0;
+}
+
+.footer .container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer_cont img {
+    padding: 0 10px;
+}
+
+
+
+

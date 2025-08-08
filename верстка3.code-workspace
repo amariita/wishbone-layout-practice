@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "верстка3"
+		},
+		{
+			"path": "../burger/images"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "верстка3"
+	}
+}
